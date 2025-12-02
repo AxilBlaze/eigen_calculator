@@ -1,17 +1,10 @@
+'''Sir please tryout the web app purely built using python nad its libraries'''
+'''https://axilblaze-eigen-calculator-app-hhqw6s.streamlit.app/'''
 import numpy as np
 import sys
 
 def get_eigen_properties(matrix_input):
-    """
-    Calculates eigenvalues and eigenvectors for a given matrix.
-    
-    Args:
-        matrix_input (list of lists or np.array): The input matrix.
-        
-    Returns:
-        dict: A dictionary containing 'eigenvalues', 'eigenvectors', 
-              and 'status' (success/error).
-    """
+  
     result = {
         "status": "success",
         "eigenvalues": None,
